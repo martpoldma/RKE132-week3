@@ -1,0 +1,23 @@
+from colorama import Fore, Style
+#Programm palub kasutajal sisestada arvu. Kasustaja sisestab arvu.
+#Programm määrab, kas arv on paaris või paaritu ja annab vastava tagasiside.
+
+#Modulus (%)
+
+number = int(input("Sisesta täisarv:"))
+
+#if number % 2 == 0:
+#    print("Arv on paaris")
+#else:
+#    print("Arv on paaritu") """
+
+#ternary operator
+#print("Arv on paaris" if number % 2 == 0 else "Arv on paaritu")
+
+#match case
+
+match number % 2: 
+    case 0:
+        print(Fore.GREEN + "Arv on paaris" + Style.RESET_ALL)
+    case _:
+        print(Fore.RED + "Arv on paaritu" + Style.RESET_ALL)
